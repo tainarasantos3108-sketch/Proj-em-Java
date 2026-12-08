@@ -1,18 +1,19 @@
-## Getting Started
+# Valores Inteiros Iguais
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Exercício em Java que lê dois números inteiros e, se forem iguais e a soma for positiva, exibe o resultado da soma.
 
-## Folder Structure
+## Estrutura
 
-The workspace contains two folders by default, where:
+- `src/ValoresInteiroIguais.java`: código-fonte do programa.
+- `.vscode/settings.json`: configuração de pastas do projeto Java no VS Code.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Como executar
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+É necessário ter o JDK instalado. No terminal, dentro desta pasta:
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+```powershell
+javac -d bin src/ValoresInteiroIguais.java
+java -cp bin ValoresInteiroIguais
+```
 
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+Os arquivos compilados ficam em `bin/` e não precisam ser enviados ao Git.
