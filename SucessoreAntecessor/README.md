@@ -1,18 +1,18 @@
-## Getting Started
+## Primeiros passos
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Boas-vindas ao desenvolvimento Java no VS Code. Este guia ajuda você a começar a escrever código Java no Visual Studio Code.
 
-## Folder Structure
+## Estrutura de pastas
 
-The workspace contains two folders by default, where:
+Por padrão, o espaço de trabalho contém duas pastas:
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+- `src`: pasta onde ficam os arquivos-fonte
+- `lib`: pasta onde ficam as dependências
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+Por padrão, os arquivos compilados são gerados na pasta `bin`.
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+> Para personalizar a estrutura de pastas, abra `.vscode/settings.json` e atualize as configurações correspondentes.
 
-## Dependency Management
+## Gerenciamento de dependências
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+A visualização `JAVA PROJECTS` permite gerenciar as dependências. Consulte [esta documentação](https://github.com/microsoft/vscode-java-dependency#manage-dependencies) para saber mais.
