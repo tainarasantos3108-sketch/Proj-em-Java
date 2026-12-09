@@ -1,18 +1,26 @@
-## Primeiros passos
+# Sucessor e Antecessor
 
-Boas-vindas ao desenvolvimento Java no VS Code. Este guia ajuda você a começar a escrever código Java no Visual Studio Code.
+Este projeto é um exercício de Java que lê um número inteiro informado pelo usuário e mostra seu sucessor e seu antecessor.
 
-## Estrutura de pastas
+## O que o programa faz
 
-Por padrão, o espaço de trabalho contém duas pastas:
+1. Solicita um número inteiro.
+2. Calcula o sucessor, somando `1` ao número.
+3. Calcula o antecessor, subtraindo `1` do número.
+4. Exibe os dois resultados no terminal.
 
-- `src`: pasta onde ficam os arquivos-fonte
-- `lib`: pasta onde ficam as dependências
+## Exemplo
 
-Por padrão, os arquivos compilados são gerados na pasta `bin`.
+Com a entrada `10`, o programa exibe:
 
-> Para personalizar a estrutura de pastas, abra `.vscode/settings.json` e atualize as configurações correspondentes.
+```text
+O Sucessor de 10 é: 11
+O Antecessor de 10 é: 9
+```
 
-## Gerenciamento de dependências
+## Conceitos praticados
 
-A visualização `JAVA PROJECTS` permite gerenciar as dependências. Consulte [esta documentação](https://github.com/microsoft/vscode-java-dependency#manage-dependencies) para saber mais.
+- Leitura de dados pelo teclado com `Scanner`.
+- Uso de variáveis do tipo `int`.
+- Operações de soma e subtração.
+- Exibição de resultados no terminal.

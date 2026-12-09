@@ -1,18 +1,35 @@
-## Primeiros passos
+# Operações com valores inteiros — ValoresInteiros2
 
-Boas-vindas ao desenvolvimento Java no VS Code. Este guia ajuda você a começar a escrever código Java no Visual Studio Code.
+Este projeto é um exercício de Java que recebe dois números inteiros, chamados `A` e `B`, e escolhe uma operação de acordo com os valores informados.
 
-## Estrutura de pastas
+## O que o programa faz
 
-Por padrão, o espaço de trabalho contém duas pastas:
+1. Solicita os valores inteiros de `A` e `B`.
+2. Se os valores forem iguais, calcula e mostra a soma.
+3. Se os valores forem diferentes, calcula e mostra a multiplicação.
+4. Exibe uma mensagem ao terminar.
 
-- `src`: pasta onde ficam os arquivos-fonte
-- `lib`: pasta onde ficam as dependências
+## Exemplos
 
-Por padrão, os arquivos compilados são gerados na pasta `bin`.
+Quando os valores são iguais:
 
-> Para personalizar a estrutura de pastas, abra `.vscode/settings.json` e atualize as configurações correspondentes.
+```text
+A = 4
+B = 4
+Resultado: 8 (soma)
+```
 
-## Gerenciamento de dependências
+Quando os valores são diferentes:
 
-A visualização `JAVA PROJECTS` permite gerenciar as dependências. Consulte [esta documentação](https://github.com/microsoft/vscode-java-dependency#manage-dependencies) para saber mais.
+```text
+A = 4
+B = 5
+Resultado: 20 (multiplicação)
+```
+
+## Conceitos praticados
+
+- Leitura de dados pelo teclado com `Scanner`.
+- Uso de variáveis do tipo `int`.
+- Decisões condicionais com `if` e `else`.
+- Operações de soma e multiplicação.
