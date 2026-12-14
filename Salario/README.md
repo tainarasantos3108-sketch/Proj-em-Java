@@ -1,18 +1,40 @@
-## Getting Started
+# 💰 Sistema de Cálculo Salarial em Java
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+## 📌 Sobre o projeto
+O programa realiza o cálculo do salário de um funcionário considerando o salário mínimo como valor de referência, adicionando percentuais de piso salarial e horas extras, além de descontar a ajuda de custo.
 
-## Folder Structure
+## ⚙️ Funcionalidades
 
-The workspace contains two folders by default, where:
+- Identificação do funcionário pelo nome.
+- Utilização do salário mínimo como base de cálculo.
+- Cálculo de 20% referente ao piso salarial.
+- Cálculo de 25% referente às horas extras.
+- Desconto de 10% referente à ajuda de custo.
+- Exibição detalhada dos valores e do salário final.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## 💻 Tecnologias utilizadas
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+- Java
+- Visual Studio Code
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## 📚 Conceitos praticados
 
-## Dependency Management
+- Variáveis e tipos primitivos (`String` e `double`).
+- Operações matemáticas.
+- Cálculo de porcentagens.
+- Concatenação de textos.
+- Método `main()`.
+- Exibição de informações com `System.out.println()`.
+- Formatação de valores monetários com `String.format()`.
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## 🎯 Objetivo de aprendizagem
+
+Este projeto faz parte da minha jornada de aprendizado em programação, com foco no desenvolvimento da lógica de programação e no aperfeiçoamento dos conhecimentos em Java.
+
+A proposta é desenvolver pequenos projetos práticos para fortalecer minha base e evoluir gradualmente na criação de sistemas.
+
+---
+
+**Status:** Concluído ✅
+
+**Desenvolvido por:** Tainara Almeida
