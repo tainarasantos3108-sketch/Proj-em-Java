@@ -19,10 +19,5 @@
 *.tar.gz
 *.rar
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
-hs_err_pid*
-replay_pid*
-ValoresInteiros/ValoresInteiros2/.vscode/settings.json
-SucessoreAntecessor/.vscode/settings.json
-Salario/.vscode/settings.json
-Atribuição/.vscode/settings.json
+# Configurações do Visual Studio Code
+**/.vscode/settings.json 
