@@ -1,6 +1,7 @@
 # 🐾 Máquina de Banho para Pets
 Projeto desenvolvido em **Java** que simula o funcionamento de uma máquina de banho para animais de estimação, permitindo controlar o banho do pet e os recursos utilizados.
 
+
 ## ⚙️ Funcionalidades
 
 - Dar banho no pet.
